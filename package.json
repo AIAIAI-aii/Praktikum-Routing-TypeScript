@@ -1,0 +1,27 @@
+{
+  "name": "praktikum-routing-typescript",
+  "version": "1.0.0",
+  "description": "Implementasi Routing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AIAIAI-aii/Praktikum-Routing-TypeScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AIAIAI-aii/Praktikum-Routing-TypeScript/issues"
+  },
+  "homepage": "https://github.com/AIAIAI-aii/Praktikum-Routing-TypeScript#readme",
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
